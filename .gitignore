@@ -1,0 +1,30 @@
+# 编译、链接中间文件与二进制产物（任务书要求不上传）
+*.o
+*.obj
+*.d
+*.ilk
+*.pdb
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+build/
+Debug/
+Release/
+.vs/
+*.sln
+*.vcxproj*
+
+# 大规模基准与外排数据（数据包要求留在本地，不提交）
+exp/exp4/data/benchmark/
+exp/exp4/data/external/
+
+# 运行输出与临时分段（留在本地）
+sorted.txt
+*.tmp
+runs/
+
+# 报告 Word 源稿与生成工具（提交只要求 report.pdf）
+*.docx
+tools/
